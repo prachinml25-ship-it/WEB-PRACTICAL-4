@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weekly Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        caption {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 8px;
+            text-align: center;
+        }
+        thead {
+            background-color: #2c3e50;
+            color: white;
+        }
+        tfoot {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+
+<table aria-label="Student Weekly Timetable">
+    <caption>Weekly Class Timetable</caption>
+
+    <colgroup>
+        <col style="background-color: #f4f4f4;">
+        <col span="5">
+    </colgroup>
+
+    <thead>
+        <tr>
+            <th scope="col">Day</th>
+            <th scope="col">9-10 AM</th>
+            <th scope="col">10-11 AM</th>
+            <th scope="col">11-12 PM</th>
+            <th scope="col">1-2 PM</th>
+            <th scope="col">2-3 PM</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <th scope="row">Monday</th>
+            <td>Mathematics</td>
+            <td>English</td>
+            <td rowspan="2">Physics Lab</td>
+            <td>History</td>
+            <td>Computer</td>
+        </tr>
+        <tr>
+            <th scope="row">Tuesday</th>
+            <td>Biology</td>
+            <td>Mathematics</td>
+            <td>Geography</td>
+            <td>Sports</td>
+        </tr>
+        <tr>
+            <th scope="row">Wednesday</th>
+            <td colspan="2">Workshop</td>
+            <td>Chemistry</td>
+            <td>Mathematics</td>
+            <td>English</td>
+        </tr>
+        <tr>
+            <th scope="row">Thursday</th>
+            <td>Physics</td>
+            <td>English</td>
+            <td>Mathematics</td>
+            <td colspan="2">Seminar</td>
+        </tr>
+        <tr>
+            <th scope="row">Friday</th>
+            <td>Chemistry</td>
+            <td>Biology</td>
+            <td>English</td>
+            <td>Computer</td>
+            <td>Sports</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="6">Total Working Days: 5</td>
+        </tr>
+    </tfoot>
+</table>
+
+</body>
+</html>
